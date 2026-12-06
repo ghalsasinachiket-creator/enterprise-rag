@@ -2,7 +2,7 @@
 title: Investor FAQ
 department: finance
 classification: public
-date: 2023-10-26
+date: 2023-05-28
 ---
 
 # Investor FAQ

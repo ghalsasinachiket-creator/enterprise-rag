@@ -1,0 +1,71 @@
+incident_id,service,severity,duration_min,root_cause
+INC-3000,gateway,SEV2,80,dependency timeout
+INC-3001,ingest,SEV1,208,expired certificate
+INC-3002,search,SEV1,66,dependency timeout
+INC-3003,billing,SEV3,44,bad config push
+INC-3004,auth,SEV1,155,bad config push
+INC-3005,billing,SEV1,119,disk pressure
+INC-3006,billing,SEV3,23,expired certificate
+INC-3007,search,SEV3,86,disk pressure
+INC-3008,ingest,SEV2,109,bad config push
+INC-3009,gateway,SEV3,155,expired certificate
+INC-3010,billing,SEV2,172,bad config push
+INC-3011,search,SEV1,105,disk pressure
+INC-3012,search,SEV1,17,bad config push
+INC-3013,search,SEV2,52,dependency timeout
+INC-3014,ingest,SEV3,106,expired certificate
+INC-3015,ingest,SEV1,213,expired certificate
+INC-3016,ingest,SEV3,85,disk pressure
+INC-3017,auth,SEV1,69,dependency timeout
+INC-3018,auth,SEV2,229,expired certificate
+INC-3019,billing,SEV1,231,disk pressure
+INC-3020,billing,SEV3,159,dependency timeout
+INC-3021,search,SEV1,189,disk pressure
+INC-3022,ingest,SEV1,202,bad config push
+INC-3023,search,SEV3,92,expired certificate
+INC-3024,search,SEV1,31,dependency timeout
+INC-3025,gateway,SEV1,59,disk pressure
+INC-3026,search,SEV3,173,expired certificate
+INC-3027,gateway,SEV2,232,disk pressure
+INC-3028,ingest,SEV3,209,bad config push
+INC-3029,ingest,SEV3,156,expired certificate
+INC-3030,gateway,SEV2,16,expired certificate
+INC-3031,search,SEV1,109,bad config push
+INC-3032,ingest,SEV2,123,disk pressure
+INC-3033,search,SEV3,62,dependency timeout
+INC-3034,search,SEV2,233,bad config push
+INC-3035,billing,SEV3,236,expired certificate
+INC-3036,ingest,SEV2,6,disk pressure
+INC-3037,auth,SEV1,215,dependency timeout
+INC-3038,billing,SEV2,5,dependency timeout
+INC-3039,auth,SEV1,210,expired certificate
+INC-3040,gateway,SEV3,111,bad config push
+INC-3041,gateway,SEV3,208,expired certificate
+INC-3042,gateway,SEV3,18,dependency timeout
+INC-3043,gateway,SEV1,141,expired certificate
+INC-3044,auth,SEV1,104,expired certificate
+INC-3045,billing,SEV3,172,disk pressure
+INC-3046,auth,SEV3,114,bad config push
+INC-3047,search,SEV3,67,dependency timeout
+INC-3048,auth,SEV1,38,expired certificate
+INC-3049,billing,SEV3,79,expired certificate
+INC-3050,ingest,SEV1,236,dependency timeout
+INC-3051,billing,SEV3,46,expired certificate
+INC-3052,auth,SEV2,84,bad config push
+INC-3053,auth,SEV1,228,bad config push
+INC-3054,auth,SEV1,21,expired certificate
+INC-3055,billing,SEV1,200,dependency timeout
+INC-3056,search,SEV1,133,dependency timeout
+INC-3057,gateway,SEV1,128,expired certificate
+INC-3058,auth,SEV2,206,bad config push
+INC-3059,search,SEV1,104,disk pressure
+INC-3060,gateway,SEV2,190,bad config push
+INC-3061,gateway,SEV1,21,disk pressure
+INC-3062,billing,SEV2,46,disk pressure
+INC-3063,ingest,SEV3,94,bad config push
+INC-3064,search,SEV2,207,dependency timeout
+INC-3065,auth,SEV3,203,dependency timeout
+INC-3066,billing,SEV1,53,dependency timeout
+INC-3067,gateway,SEV3,183,bad config push
+INC-3068,billing,SEV3,238,dependency timeout
+INC-3069,gateway,SEV2,104,expired certificate

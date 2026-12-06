@@ -1,0 +1,52 @@
+contract_id,counterparty,value_inr_lakh,renewal_month,status
+C-500,Cobalt Cloud,15,01,in renewal
+C-501,Cobalt Cloud,5,10,in renewal
+C-502,Harlow Freight Ltd,175,06,expired
+C-503,Arden Logistics,111,12,active
+C-504,Arden Logistics,123,02,active
+C-505,Harlow Freight Ltd,157,09,expired
+C-506,Harlow Freight Ltd,156,03,in renewal
+C-507,Veritas Audit LLP,146,09,expired
+C-508,Arden Logistics,35,10,active
+C-509,Arden Logistics,67,05,expired
+C-510,Veritas Audit LLP,80,01,active
+C-511,Harlow Freight Ltd,81,11,active
+C-512,Arden Logistics,213,07,active
+C-513,Arden Logistics,92,07,active
+C-514,Arden Logistics,24,08,in renewal
+C-515,Arden Logistics,109,01,active
+C-516,Arden Logistics,88,03,expired
+C-517,Harlow Freight Ltd,40,09,expired
+C-518,Harlow Freight Ltd,97,02,active
+C-519,Arden Logistics,201,06,in renewal
+C-520,Harlow Freight Ltd,51,10,active
+C-521,Harlow Freight Ltd,64,01,in renewal
+C-522,Arden Logistics,220,09,expired
+C-523,Harlow Freight Ltd,212,12,expired
+C-524,Arden Logistics,146,11,in renewal
+C-525,Harlow Freight Ltd,108,01,in renewal
+C-526,Veritas Audit LLP,28,11,in renewal
+C-527,Arden Logistics,194,01,active
+C-528,Harlow Freight Ltd,29,10,active
+C-529,Harlow Freight Ltd,127,01,in renewal
+C-530,Arden Logistics,108,09,active
+C-531,Arden Logistics,45,10,expired
+C-532,Cobalt Cloud,25,06,active
+C-533,Cobalt Cloud,171,10,expired
+C-534,Harlow Freight Ltd,166,01,in renewal
+C-535,Cobalt Cloud,191,12,active
+C-536,Cobalt Cloud,193,11,expired
+C-537,Cobalt Cloud,109,01,expired
+C-538,Arden Logistics,152,12,active
+C-539,Veritas Audit LLP,145,04,active
+C-540,Veritas Audit LLP,59,10,expired
+C-541,Veritas Audit LLP,54,09,in renewal
+C-542,Arden Logistics,39,07,expired
+C-543,Veritas Audit LLP,153,05,in renewal
+C-544,Cobalt Cloud,162,02,expired
+C-545,Veritas Audit LLP,70,11,expired
+C-546,Veritas Audit LLP,5,02,in renewal
+C-547,Cobalt Cloud,196,05,expired
+C-548,Cobalt Cloud,152,03,expired
+C-549,Harlow Freight Ltd,176,04,active
+C-550,Harlow Freight Ltd,64,04,expired

@@ -304,15 +304,15 @@ CSV_SPECS = {
 }
 
 
-def csv_row(rng, dept, i):
+def csv_row(rng, dept, name, i):
     if dept == "hr":
         return [f"B{rng.randint(1, 8)}", rng.choice(["Engineering", "Sales", "Support", "Design"]),
                 (lo := rng.randint(6, 30)), lo + rng.randint(4, 15), rng.choice(["annual", "half-yearly"])]
-    if dept == "finance" and i % 2 == 0:
+    if name == "expense_ledger":
         return [f"E{1000 + i}", rng.choice(["Platform", "Sales", "Support", "Research"]),
                 rng.choice(["travel", "software", "hardware", "training"]), rng.randint(2_000, 900_000),
                 rng.choice(["R. Iyer", "S. Menon", "A. Kulkarni", "P. Shah"]), f"2026-{rng.randint(1, 11):02d}"]
-    if dept == "finance":
+    if name == "budget_lines":
         return [f"L{200 + i}", rng.choice(["Platform", "Sales", "Support", "Research"]), 2027,
                 rng.randint(40, 600), rng.choice(["R. Iyer", "S. Menon", "A. Kulkarni"])]
     if dept == "engineering":
@@ -402,7 +402,7 @@ def main():
             w = csv.writer(f)
             w.writerow(header)
             for i in range(n_rows):
-                w.writerow(csv_row(rng, dept, i))
+                w.writerow(csv_row(rng, dept, name, i))
         manifest.append(dict(path=rel(path), department=dept, access_tier=tier, tier_level=TIERS[tier],
                              date=d.isoformat(), format="csv", title=name, rows=n_rows))
 

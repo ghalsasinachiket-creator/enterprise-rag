@@ -2,7 +2,7 @@
 title: Service Restart Runbook
 department: engineering
 classification: internal
-date: 2024-02-28
+date: 2026-11-01
 ---
 
 # Service Restart Runbook

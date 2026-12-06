@@ -260,68 +260,68 @@
     "rows": 55
   },
   {
-    "path": "finance/confidential/2025-11-03_budget_lines.csv",
+    "path": "finance/confidential/2023-11-07_budget_lines.csv",
     "department": "finance",
     "access_tier": "confidential",
     "tier_level": 2,
-    "date": "2025-11-03",
+    "date": "2023-11-07",
     "format": "csv",
     "title": "budget_lines",
-    "rows": 45
+    "rows": 53
   },
   {
-    "path": "engineering/internal/2023-12-15_incident_log.csv",
+    "path": "engineering/internal/2025-01-04_incident_log.csv",
     "department": "engineering",
     "access_tier": "internal",
     "tier_level": 1,
-    "date": "2023-12-15",
+    "date": "2025-01-04",
     "format": "csv",
     "title": "incident_log",
-    "rows": 68
-  },
-  {
-    "path": "legal/internal/2026-01-21_contract_register.csv",
-    "department": "legal",
-    "access_tier": "internal",
-    "tier_level": 1,
-    "date": "2026-01-21",
-    "format": "csv",
-    "title": "contract_register",
     "rows": 70
   },
   {
-    "path": "hr/public/2026-07-24_employee-faq.md",
+    "path": "legal/internal/2026-08-08_contract_register.csv",
+    "department": "legal",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2026-08-08",
+    "format": "csv",
+    "title": "contract_register",
+    "rows": 51
+  },
+  {
+    "path": "hr/public/2023-04-06_employee-faq.md",
     "department": "hr",
     "access_tier": "public",
     "tier_level": 0,
-    "date": "2026-07-24",
+    "date": "2023-04-06",
     "format": "md",
     "title": "Employee FAQ"
   },
   {
-    "path": "finance/public/2023-10-26_investor-faq.md",
+    "path": "finance/public/2023-05-28_investor-faq.md",
     "department": "finance",
     "access_tier": "public",
     "tier_level": 0,
-    "date": "2023-10-26",
+    "date": "2023-05-28",
     "format": "md",
     "title": "Investor FAQ"
   },
   {
-    "path": "engineering/internal/2024-02-28_service-restart-runbook.md",
+    "path": "engineering/internal/2026-11-01_service-restart-runbook.md",
     "department": "engineering",
     "access_tier": "internal",
     "tier_level": 1,
-    "date": "2024-02-28",
+    "date": "2026-11-01",
     "format": "md",
     "title": "Service Restart Runbook"
   },
   {
-    "path": "legal/internal/2025-03-08_nda-handling-guide.md",
+    "path": "legal/internal/2025-03-19_nda-handling-guide.md",
     "department": "legal",
     "access_tier": "internal",
     "tier_level": 1,
-    "date": "2025-03-08",
+    "date": "2025-03-19",
     "format": "md",
     "title": "NDA Handling Guide"
   }
