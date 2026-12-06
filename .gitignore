@@ -6,4 +6,3 @@ __pycache__/
 .ipynb_checkpoints/
 qdrant_storage/
 chroma_db/
-benchmarks/results/*.png
