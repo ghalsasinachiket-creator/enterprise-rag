@@ -1,0 +1,328 @@
+[
+  {
+    "path": "hr/public/2026-08-02_careers-and-benefits-overview.pdf",
+    "department": "hr",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2026-08-02",
+    "format": "pdf",
+    "title": "Careers and Benefits Overview",
+    "pages": 5
+  },
+  {
+    "path": "hr/public/2023-10-11_code-of-conduct-summary.pdf",
+    "department": "hr",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2023-10-11",
+    "format": "pdf",
+    "title": "Code of Conduct Summary",
+    "pages": 5
+  },
+  {
+    "path": "hr/internal/2024-09-24_leave-policy-handbook.pdf",
+    "department": "hr",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2024-09-24",
+    "format": "pdf",
+    "title": "Leave Policy Handbook",
+    "pages": 6
+  },
+  {
+    "path": "hr/internal/2024-07-13_employee-onboarding-guide.pdf",
+    "department": "hr",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2024-07-13",
+    "format": "pdf",
+    "title": "Employee Onboarding Guide",
+    "pages": 5
+  },
+  {
+    "path": "hr/confidential/2025-07-17_compensation-bands-and-review-cycle.pdf",
+    "department": "hr",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-07-17",
+    "format": "pdf",
+    "title": "Compensation Bands and Review Cycle",
+    "pages": 5
+  },
+  {
+    "path": "hr/confidential/2025-03-21_disciplinary-procedure-casebook.pdf",
+    "department": "hr",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-03-21",
+    "format": "pdf",
+    "title": "Disciplinary Procedure Casebook",
+    "pages": 5
+  },
+  {
+    "path": "finance/public/2023-07-13_annual-report-highlights.pdf",
+    "department": "finance",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2023-07-13",
+    "format": "pdf",
+    "title": "Annual Report Highlights",
+    "pages": 6
+  },
+  {
+    "path": "finance/public/2024-02-25_sustainability-disclosure.pdf",
+    "department": "finance",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2024-02-25",
+    "format": "pdf",
+    "title": "Sustainability Disclosure",
+    "pages": 7
+  },
+  {
+    "path": "finance/internal/2025-04-26_quarterly-expense-review.pdf",
+    "department": "finance",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2025-04-26",
+    "format": "pdf",
+    "title": "Quarterly Expense Review",
+    "pages": 7
+  },
+  {
+    "path": "finance/internal/2023-10-04_procurement-policy.pdf",
+    "department": "finance",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2023-10-04",
+    "format": "pdf",
+    "title": "Procurement Policy",
+    "pages": 6
+  },
+  {
+    "path": "finance/confidential/2025-03-09_budget-forecast-and-acquisition-planning.pdf",
+    "department": "finance",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-03-09",
+    "format": "pdf",
+    "title": "Budget Forecast and Acquisition Planning",
+    "pages": 7
+  },
+  {
+    "path": "finance/confidential/2026-09-25_audit-findings-memo.pdf",
+    "department": "finance",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2026-09-25",
+    "format": "pdf",
+    "title": "Audit Findings Memo",
+    "pages": 6
+  },
+  {
+    "path": "engineering/public/2024-09-23_public-api-guide.pdf",
+    "department": "engineering",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2024-09-23",
+    "format": "pdf",
+    "title": "Public API Guide",
+    "pages": 5
+  },
+  {
+    "path": "engineering/public/2023-12-24_open-source-contribution-guidelines.pdf",
+    "department": "engineering",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2023-12-24",
+    "format": "pdf",
+    "title": "Open Source Contribution Guidelines",
+    "pages": 7
+  },
+  {
+    "path": "engineering/internal/2025-08-21_deployment-runbook.pdf",
+    "department": "engineering",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2025-08-21",
+    "format": "pdf",
+    "title": "Deployment Runbook",
+    "pages": 7
+  },
+  {
+    "path": "engineering/internal/2023-07-05_incident-postmortem-collection.pdf",
+    "department": "engineering",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2023-07-05",
+    "format": "pdf",
+    "title": "Incident Postmortem Collection",
+    "pages": 7
+  },
+  {
+    "path": "engineering/confidential/2025-02-12_security-architecture-review.pdf",
+    "department": "engineering",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-02-12",
+    "format": "pdf",
+    "title": "Security Architecture Review",
+    "pages": 6
+  },
+  {
+    "path": "engineering/confidential/2025-09-23_credential-rotation-plan.pdf",
+    "department": "engineering",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-09-23",
+    "format": "pdf",
+    "title": "Credential Rotation Plan",
+    "pages": 7
+  },
+  {
+    "path": "legal/public/2025-04-15_privacy-policy.pdf",
+    "department": "legal",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2025-04-15",
+    "format": "pdf",
+    "title": "Privacy Policy",
+    "pages": 7
+  },
+  {
+    "path": "legal/public/2025-02-22_terms-of-service-summary.pdf",
+    "department": "legal",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2025-02-22",
+    "format": "pdf",
+    "title": "Terms of Service Summary",
+    "pages": 5
+  },
+  {
+    "path": "legal/internal/2026-09-05_vendor-contract-checklist.pdf",
+    "department": "legal",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2026-09-05",
+    "format": "pdf",
+    "title": "Vendor Contract Checklist",
+    "pages": 6
+  },
+  {
+    "path": "legal/internal/2024-05-17_intellectual-property-guidelines.pdf",
+    "department": "legal",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2024-05-17",
+    "format": "pdf",
+    "title": "Intellectual Property Guidelines",
+    "pages": 6
+  },
+  {
+    "path": "legal/confidential/2026-01-07_litigation-status-report.pdf",
+    "department": "legal",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2026-01-07",
+    "format": "pdf",
+    "title": "Litigation Status Report",
+    "pages": 7
+  },
+  {
+    "path": "legal/confidential/2025-01-28_merger-due-diligence-notes.pdf",
+    "department": "legal",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-01-28",
+    "format": "pdf",
+    "title": "Merger Due Diligence Notes",
+    "pages": 6
+  },
+  {
+    "path": "hr/confidential/2024-04-13_salary_bands.csv",
+    "department": "hr",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2024-04-13",
+    "format": "csv",
+    "title": "salary_bands",
+    "rows": 62
+  },
+  {
+    "path": "finance/internal/2023-02-12_expense_ledger.csv",
+    "department": "finance",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2023-02-12",
+    "format": "csv",
+    "title": "expense_ledger",
+    "rows": 55
+  },
+  {
+    "path": "finance/confidential/2025-11-03_budget_lines.csv",
+    "department": "finance",
+    "access_tier": "confidential",
+    "tier_level": 2,
+    "date": "2025-11-03",
+    "format": "csv",
+    "title": "budget_lines",
+    "rows": 45
+  },
+  {
+    "path": "engineering/internal/2023-12-15_incident_log.csv",
+    "department": "engineering",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2023-12-15",
+    "format": "csv",
+    "title": "incident_log",
+    "rows": 68
+  },
+  {
+    "path": "legal/internal/2026-01-21_contract_register.csv",
+    "department": "legal",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2026-01-21",
+    "format": "csv",
+    "title": "contract_register",
+    "rows": 70
+  },
+  {
+    "path": "hr/public/2026-07-24_employee-faq.md",
+    "department": "hr",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2026-07-24",
+    "format": "md",
+    "title": "Employee FAQ"
+  },
+  {
+    "path": "finance/public/2023-10-26_investor-faq.md",
+    "department": "finance",
+    "access_tier": "public",
+    "tier_level": 0,
+    "date": "2023-10-26",
+    "format": "md",
+    "title": "Investor FAQ"
+  },
+  {
+    "path": "engineering/internal/2024-02-28_service-restart-runbook.md",
+    "department": "engineering",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2024-02-28",
+    "format": "md",
+    "title": "Service Restart Runbook"
+  },
+  {
+    "path": "legal/internal/2025-03-08_nda-handling-guide.md",
+    "department": "legal",
+    "access_tier": "internal",
+    "tier_level": 1,
+    "date": "2025-03-08",
+    "format": "md",
+    "title": "NDA Handling Guide"
+  }
+]

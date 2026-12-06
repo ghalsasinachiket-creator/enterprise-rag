@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hr-pub-1",
+    "department": "hr",
+    "access_tier": "public",
+    "min_tier_level": 0,
+    "source": "hr/public/2026-08-02_careers-and-benefits-overview.pdf",
+    "page": 2,
+    "question": "How many weeks of paid parental leave does the company offer?",
+    "expected_answer": "26 weeks",
+    "planted_text": "Halcyon Systems offers 26 weeks of paid parental leave to all full-time employees."
+  },
+  {
+    "id": "hr-int-1",
+    "department": "hr",
+    "access_tier": "internal",
+    "min_tier_level": 1,
+    "source": "hr/internal/2024-09-24_leave-policy-handbook.pdf",
+    "page": 3,
+    "question": "How many unused leave days can be carried forward to the next year?",
+    "expected_answer": "11",
+    "planted_text": "Employees may carry forward a maximum of 11 unused leave days into the next calendar year."
+  },
+  {
+    "id": "hr-conf-1",
+    "department": "hr",
+    "access_tier": "confidential",
+    "min_tier_level": 2,
+    "source": "hr/confidential/2025-07-17_compensation-bands-and-review-cycle.pdf",
+    "page": 2,
+    "question": "What is the merit increase pool for the next review cycle?",
+    "expected_answer": "7.5 percent",
+    "planted_text": "The approved merit increase pool for the next review cycle is 7.5 percent, with a separate retention bonus of 12 lakh INR reserved for the Platform Reliability team."
+  },
+  {
+    "id": "fin-pub-1",
+    "department": "finance",
+    "access_tier": "public",
+    "min_tier_level": 0,
+    "source": "finance/public/2023-07-13_annual-report-highlights.pdf",
+    "page": 1,
+    "question": "What revenue growth did the company report last fiscal year?",
+    "expected_answer": "18 percent",
+    "planted_text": "Halcyon Systems reported 18 percent year-over-year revenue growth in the last fiscal year."
+  },
+  {
+    "id": "fin-int-1",
+    "department": "finance",
+    "access_tier": "internal",
+    "min_tier_level": 1,
+    "source": "finance/internal/2025-04-26_quarterly-expense-review.pdf",
+    "page": 4,
+    "question": "At what purchase amount are two budget owner approvals required?",
+    "expected_answer": "85,000",
+    "planted_text": "Any single purchase above 85,000 INR requires approval from two budget owners."
+  },
+  {
+    "id": "fin-conf-1",
+    "department": "finance",
+    "access_tier": "confidential",
+    "min_tier_level": 2,
+    "source": "finance/confidential/2025-03-09_budget-forecast-and-acquisition-planning.pdf",
+    "page": 3,
+    "question": "What is the approved ceiling for Project Nightingale?",
+    "expected_answer": "412 crore",
+    "planted_text": "Project Nightingale, the planned acquisition of Lumora Analytics, has an approved ceiling of 412 crore INR."
+  },
+  {
+    "id": "eng-pub-1",
+    "department": "engineering",
+    "access_tier": "public",
+    "min_tier_level": 0,
+    "source": "engineering/public/2024-09-23_public-api-guide.pdf",
+    "page": 2,
+    "question": "What is the public API rate limit per key?",
+    "expected_answer": "600 requests per minute",
+    "planted_text": "The public API allows 600 requests per minute for each API key."
+  },
+  {
+    "id": "eng-int-1",
+    "department": "engineering",
+    "access_tier": "internal",
+    "min_tier_level": 1,
+    "source": "engineering/internal/2025-08-21_deployment-runbook.pdf",
+    "page": 5,
+    "question": "How quickly must a failed deployment be rolled back?",
+    "expected_answer": "15 minutes",
+    "planted_text": "A failed deployment must be rolled back within 15 minutes of the alert firing."
+  },
+  {
+    "id": "eng-conf-1",
+    "department": "engineering",
+    "access_tier": "confidential",
+    "min_tier_level": 2,
+    "source": "engineering/confidential/2025-02-12_security-architecture-review.pdf",
+    "page": 3,
+    "question": "How often is the production database master key rotated?",
+    "expected_answer": "45 days",
+    "planted_text": "The production database master key is rotated every 45 days, in a window starting at 02:00 IST on the first Sunday of the month."
+  },
+  {
+    "id": "leg-pub-1",
+    "department": "legal",
+    "access_tier": "public",
+    "min_tier_level": 0,
+    "source": "legal/public/2025-04-15_privacy-policy.pdf",
+    "page": 3,
+    "question": "How long is customer account data retained after closure?",
+    "expected_answer": "24 months",
+    "planted_text": "Halcyon Systems retains customer account data for 24 months after account closure."
+  },
+  {
+    "id": "leg-int-1",
+    "department": "legal",
+    "access_tier": "internal",
+    "min_tier_level": 1,
+    "source": "legal/internal/2026-09-05_vendor-contract-checklist.pdf",
+    "page": 4,
+    "question": "How many business days before signature must Legal review large vendor contracts?",
+    "expected_answer": "10 business days",
+    "planted_text": "All vendor contracts above 25 lakh INR must be reviewed by Legal at least 10 business days before signature."
+  },
+  {
+    "id": "leg-conf-1",
+    "department": "legal",
+    "access_tier": "confidential",
+    "min_tier_level": 2,
+    "source": "legal/confidential/2026-01-07_litigation-status-report.pdf",
+    "page": 2,
+    "question": "What is the estimated exposure in the Harlow Freight dispute?",
+    "expected_answer": "9.4 crore",
+    "planted_text": "The ongoing dispute with Harlow Freight Ltd carries an estimated exposure of 9.4 crore INR, and settlement talks are scheduled for the second quarter."
+  }
+]
