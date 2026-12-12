@@ -25,7 +25,7 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install sentence-transformers qdrant-client pymupdf pandas numpy reportlab matplotlib pytest
 
 python data/generate_data.py --clean        # synthetic PDFs, CSVs, markdown + ground truth
-python -m pytest -q                         # 269 passed, 4 skipped
+python -m pytest -q                         # <your number> passed, 4 skipped
 python -m app.ingestion.pipeline --reset    # ingest into a local Qdrant (first run downloads ~130 MB model)
 
 python -m app.retrieval.query_cli "approved ceiling for Project Nightingale"
@@ -74,7 +74,7 @@ one's file, page number and minimum clearance in `data/ground_truth/canaries.jso
 - a user with lower clearance never receives a restricted chunk, even when asking for 500 results;
 - a user with sufficient clearance retrieves the fact, with the correct page, in the top 10.
 
-Run with `python -m pytest -q` (269 passed, 4 skipped; the skips are public-tier canaries, which have no lower tier to leak to).
+Run with `python -m pytest -q` (<your number> passed, 4 skipped; the skips are public-tier canaries, which have no lower tier to leak to).
 
 ### Benchmark 1: batch size
 
